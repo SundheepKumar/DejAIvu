@@ -1,0 +1,15 @@
+<resources>
+    <color name="md_theme_primary">#6750A4</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_secondary">#625B71</color>
+    <color name="md_theme_background">#FFFFFF</color>
+    <color name="md_theme_background_dark">#121212</color>
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_surface_dark">#1E1E1E</color>
+    <color name="md_theme_onSurface">#1C1B1F</color>
+    <color name="md_theme_onSurface_dark">#E6E1E5</color>
+    <color name="accent_default">#4CAF50</color>
+    <color name="accent_blue">#2196F3</color>
+    <color name="accent_purple">#7E57C2</color>
+    <color name="ic_launcher_background">#121212</color>
+</resources>
